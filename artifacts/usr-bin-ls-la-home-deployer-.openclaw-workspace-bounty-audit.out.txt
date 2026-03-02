@@ -1,0 +1,8 @@
+>> /usr/bin/ls -la /home/deployer/.openclaw/workspace-bounty/audits/github.com-Halo-Protocol-halo-poc-20260302-151806
+total 24
+drwxrwxr-x  4 deployer deployer 4096 Mar  2 15:18 .
+drwxrwxr-x 16 deployer deployer 4096 Mar  2 15:18 ..
+drwxrwxr-x  2 deployer deployer 4096 Mar  2 15:18 artifacts
+-rw-rw-r--  1 deployer deployer 1470 Mar  2 15:18 commands.log
+-rw-rw-r--  1 deployer deployer  710 Mar  2 15:18 REPORT.md
+drwxrwxr-x  8 deployer deployer 4096 Mar  2 15:18 target

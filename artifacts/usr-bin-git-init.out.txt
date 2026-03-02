@@ -1,0 +1,2 @@
+>> /usr/bin/git init
+Initialized empty Git repository in /home/deployer/.openclaw/workspace-bounty/audits/github.com-Halo-Protocol-halo-poc-20260302-151806/.git/

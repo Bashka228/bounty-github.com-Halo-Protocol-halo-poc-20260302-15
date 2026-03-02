@@ -1,0 +1,17 @@
+/usr/bin/pwd | exit=0
+/usr/bin/uname -a | exit=0
+/usr/bin/date | exit=0
+/usr/bin/git clone https://github.com/Halo-Protocol/halo-poc target | exit=0
+/usr/bin/git status | exit=0
+/usr/bin/git remote -v | exit=0
+/usr/bin/git branch | exit=0
+/usr/bin/git log -n 5 --oneline | exit=0
+/usr/bin/bash -lc cd '/home/deployer/.openclaw/workspace-bounty/audits/github.com-Halo-Protocol-halo-poc-20260302-151806/target' && find . -type f -name '*.sol' | wc -l | exit=0
+/usr/bin/bash -lc cd '/home/deployer/.openclaw/workspace-bounty/audits/github.com-Halo-Protocol-halo-poc-20260302-151806/target' && find . -type f -name '*.sol' | head -n 50 | exit=0
+/usr/bin/bash -lc cd '/home/deployer/.openclaw/workspace-bounty/audits/github.com-Halo-Protocol-halo-poc-20260302-151806/target' && echo CONTRACT_ROOT='./packages/contracts' && ls -la './packages/contracts' | sed -n '1,120p' | exit=0
+/usr/bin/bash -lc cd '/home/deployer/.openclaw/workspace-bounty/audits/github.com-Halo-Protocol-halo-poc-20260302-151806/target/./packages/contracts' && slither . --print human-summary | exit=1
+/usr/bin/bash -lc cd '/home/deployer/.openclaw/workspace-bounty/audits/github.com-Halo-Protocol-halo-poc-20260302-151806/target/./packages/contracts' && forge test -vvv | exit=1
+/usr/bin/grep -RInF --line-number --color=never --exclude-dir=.git -e tx.origin -e delegatecall -e call{value: -e selfdestruct -e ecrecover -e permit( -e signature -e reentr -e unchecked -e upgrade -e initialize . | exit=0
+/usr/bin/ls -la /home/deployer/.openclaw/workspace-bounty/audits/github.com-Halo-Protocol-halo-poc-20260302-151806 | exit=0
+/usr/bin/cat /home/deployer/.openclaw/workspace-bounty/audits/github.com-Halo-Protocol-halo-poc-20260302-151806/REPORT.md | exit=0
+/usr/bin/git init | exit=0

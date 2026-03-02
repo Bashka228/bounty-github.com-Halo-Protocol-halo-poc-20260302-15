@@ -1,0 +1,6 @@
+>> /usr/bin/git log -n 5 --oneline
+313f2bd fix(frontend): resolve all build errors for Vercel deployment
+7ef7980 fix(frontend): build SDK before frontend and add extensionAlias for .js imports
+3895a8d fix(frontend): rename next.config.ts to .mjs and add vercel.json
+0917094 chore: add implementation plan, original spec docs, and mobile scaffold
+0363fc2 docs: add deployment guide and API reference
